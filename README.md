@@ -115,3 +115,17 @@ GitHub: https://github.com/chinnamsettisandeep-cyber/Fitness-Log-Progress-Coach
 
 ## 14. Live Application
 https://fitness-log-progress-coach-7ngft8imwgikffed8zgnop.streamlit.app/
+
+## Skills Learned
+
+Through this project, I developed the following skills:
+
+- **Python:** Data handling, validation, functions, and error handling.
+- **Pandas:** CSV processing, weekly calculations, grouping, and data analysis.
+- **Streamlit:** Building interactive web applications and displaying charts and tables.
+- **Generative AI:** Using Groq API to generate workout summaries and plans.
+- **Prompt Engineering:** Writing clear instructions and improving AI responses.
+- **AI Output Validation:** Using Python to verify AI-generated plans and enforce the 10% training volume limit.
+- **Testing and Debugging:** Testing edge cases, identifying bugs, and checking fixes.
+- **Git and GitHub:** Version control and project submission.
+- **Responsible AI:** Avoiding medical advice and validating AI output before displaying it.
